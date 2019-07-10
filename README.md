@@ -14,7 +14,7 @@ We use Efficient Sparse Subspace Clustering by Nearest Neighbour Filtering (kssc
 We test our methods with two different datasets :
 
 1.  59 TMAs with three adjacent sections:
-To run this code, you need to download data file from [Dropbox](https://www.dropbox.com/sh/yai5p0x8h1iujhj/AADZxBArryLj-0VvxS4D8LDQa?dl=0):
+To run this code, you need to download data file from [Link](https://www.dropbox.com/sh/yai5p0x8h1iujhj/AADZxBArryLj-0VvxS4D8LDQa?dl=0):
 
 [input data file]
 *  run_BM-Her2N75-15_MeanIntensity_filtered.csv
@@ -29,7 +29,8 @@ To run this code, you need to download data file from [Dropbox](https://www.drop
 *  est_result_data_Ngroup_20.mat  
 
 
-2.  longitudinal biopsies sample (Bx1/Bx2): ex_norm_int_bx.m
+2.  longitudinal biopsies sample (Bx1/Bx2): 
+to run this code (ex_norm_int_bx.m), you need to download data file from [Link](https://www.dropbox.com/sh/8vqqpo081cj1i6t/AACzIB2StfxEZKmD-bknnzISa?dl=0):
 *  Feat_Bx1.csv
 *  Feat_Bx2.csv
 
