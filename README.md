@@ -2,9 +2,18 @@
 
 Robust Intensity Normalization Method for Multiplexed Imaging (bioRxiv: )
 
+Our approach is composed of two parts: 1) identify mutually exclusive marker pairs (i.e., negative control markers) in multiplexed imaging data and 2) normalize reference intensity by the inferred autofluorescence level of negative control.
+We use Efficient Sparse Subspace Clustering by Nearest Neighbour Filtering (kssc) for identifying cell types (required libraries: kssc, Subkit, NCut, Vlfeat)
+*  https://arxiv.org/abs/1704.03958
+*  https://github.com/sjtrny/kssc
+*  Subkit: https://github.com/sjtrny/SubKit
+*  NCut: http://www.cis.upenn.edu/~jshi/software/
+*  Vlfeat: http://www.vlfeat.org/
+
+
 We test our methods with two different datasets :
 
-1.  59 TMAs with three adjacent section:
+1.  59 TMAs with three adjacent sections:
 To run this code, you need to download data file from [Dropbox](https://www.dropbox.com/sh/yai5p0x8h1iujhj/AADZxBArryLj-0VvxS4D8LDQa?dl=0):
 
 [input data file]
