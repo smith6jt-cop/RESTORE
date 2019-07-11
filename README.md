@@ -30,7 +30,7 @@ To run analysis code, you need to download data file from [Link](https://www.dro
 
 
 2.  longitudinal biopsies sample (Bx1/Bx2): 
-to run this code (ex_norm_int_bx.m), you need to download data file from [Link](https://www.dropbox.com/sh/8vqqpo081cj1i6t/AACzIB2StfxEZKmD-bknnzISa?dl=0):
+to run this code ( ex_int_norm_long_bx.m), you need to download data file from [Link](https://www.dropbox.com/sh/8vqqpo081cj1i6t/AACzIB2StfxEZKmD-bknnzISa?dl=0):
 *  Feat_Bx1.csv
 *  Feat_Bx2.csv
 
