@@ -2,6 +2,9 @@
 
 Robust Intensity Normalization Method for Multiplexed Imaging (bioRxiv: )
 
+Contact: Young Hwan Chang (chanyo@ohsu.edu)
+
+
 Our approach is composed of two parts: 1) identify mutually exclusive marker pairs (i.e., negative control markers) in multiplexed imaging data and 2) normalize reference intensity by the inferred autofluorescence level of negative control.
 We use Efficient Sparse Subspace Clustering by Nearest Neighbour Filtering (kssc) for identifying cell types (required libraries: kssc, Subkit, NCut, Vlfeat)
 *  https://arxiv.org/abs/1704.03958
