@@ -6,7 +6,7 @@ Contact: Young Hwan Chang (chanyo@ohsu.edu)
 
 
 Our approach is composed of two parts: 1) identify mutually exclusive marker pairs (i.e., negative control markers) in multiplexed imaging data and 2) normalize reference intensity by the inferred autofluorescence level of negative control.
-We use Efficient Sparse Subspace Clustering by Nearest Neighbour Filtering (kssc) for identifying cell types (required libraries: kssc, Subkit, NCut, Vlfeat). To run our code, you need to install libraries as follows:
+We use Efficient Sparse Subspace Clustering by Nearest Neighbour Filtering (kssc) for identifying cell types (required libraries: kssc, Subkit, NCut, Vlfeat). In order to test our code, it is necesary to install/add libraries as below: 
 *  https://arxiv.org/abs/1704.03958
 *  https://github.com/sjtrny/kssc
 *  Subkit: https://github.com/sjtrny/SubKit
