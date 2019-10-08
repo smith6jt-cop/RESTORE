@@ -1,6 +1,6 @@
 # cycIF_int_norm
 
-Robust Intensity Normalization Method for Multiplexed Imaging (bioRxiv: )
+Robust Intensity Normalization Method for Multiplexed Imaging ([bioRxiv](https://www.biorxiv.org/content/10.1101/792770v1))
 
 Contact: Young Hwan Chang (chanyo@ohsu.edu)
 
