@@ -1,4 +1,4 @@
 python_code/data
 *results*
-python_code/.ipython_checkpoints
-python_code/*.log
+python_code/.ipynb_checkpoints
+python_code/ghostdriver.log
