@@ -77,12 +77,12 @@ end
 figure(1)
 subplot(121); 
 violinplot(corr_R(:,1:3)); title('corr coef (cell comp. based) - local')
-xticklabels({'r_{12}', 'r_{13}', 'r_{23}'});
+xticklabels({'r_{12}', 'r_{23}', 'r_{13}'});
 axis([0 4 -1 1]);
 grid on;
 subplot(122);
 violinplot(corr_R(:,4:6)); title('corr coef (cell comp. based) - global')
-xticklabels({'r_{12}', 'r_{13}', 'r_{23}'});
+xticklabels({'r_{12}', 'r_{23}', 'r_{13}'});
 axis([0 4 -1 1]);
 grid on;
 
@@ -106,13 +106,13 @@ figure(2)
 subplot(121);
 violinplot(corr_R1);
 title('corr coef (marker or cell based) - local')
-xticklabels({'r_{12}', 'r_{13}', 'r_{23}'});
+xticklabels({'r_{12}', 'r_{23}', 'r_{13}'});
 axis([0 4 -0.25 1])
 grid on;
 subplot(122);
 violinplot(corr_R2);
 title('corr coef (marker or cell based) - global')
-xticklabels({'r_{12}', 'r_{13}', 'r_{23}'});
+xticklabels({'r_{12}', 'r_{23}', 'r_{13}'});
 axis([0 4 -0.25 1])
 grid on;
 
@@ -120,7 +120,7 @@ grid on;
 %% cell composition comparision by using unsupervised clustering w/ and w/o normalization
 % corr. coeff. based on cell composition comparison by using kmean clustering w/ and w/o normalization
 
-xtick_label = {'r_{12}','r_{13}', 'r_{23}'};
+xtick_label = {'r_{12}','r_{23}', 'r_{13}'};
 N_cond = length(R);
 for k=1:length(R)
     
