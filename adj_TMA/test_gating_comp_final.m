@@ -69,7 +69,8 @@ for scene=1:length(unique_scene);
         
         corr_R = [corr_R; ...
                     [r1(1,2) r1(1,3) r1(2,3) r2(1,2) r2(1,3) r2(2,3)]];
-           
+           % r13 -> r23
+           % r23 -> r13 in section so we change plot label below
         
        
 end
