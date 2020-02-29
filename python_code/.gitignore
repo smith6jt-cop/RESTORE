@@ -1,4 +1,7 @@
-/data
+./data
 *results*
 .ipynb_checkpoints
+./yunqi
+./dev
+./summary
 ghostdriver.log
